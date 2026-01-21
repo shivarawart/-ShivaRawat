@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 🌟 にちは! (Hello!) Welcome to my GitHub profile! 🎉  
 
 ---
@@ -116,3 +117,5 @@ export default defineConfig([
 ])
 ```
 >>>>>>> d55f137 (add comit)
+=======
+>>>>>>> 85e851c (Update project code)
