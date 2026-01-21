@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@layer utilities {
+  .perspective-1200 {
+    perspective: 1200px;
+  }
+}
+
+/* Optional – grain texture (you can download 256×256 subtle grain png) */
+.bg-grain {
+  background-image: url('/grain.png');
+  background-repeat: repeat;
+  mix-blend-mode: overlay;
+  opacity: 0.06;
+}
+
+/* Better selection */
+::selection {
+  background: #991b1b80;
+  color: white;
+}
