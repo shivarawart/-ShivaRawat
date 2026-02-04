@@ -1,121 +1,105 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
-🌟 にちは! (Hello!) Welcome to my GitHub profile! 🎉  
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=slice&color=gradient&height=180&section=header&text=Shiva%20Rawat&fontSize=60&fontColor=fff&fontAlignY=35&animation=twinkling&desc=Full-Stack%20Developer%20%7C%20Creative%20Engineer&descAlign=62&descAlignY=55&descSize=22" alt="header" />
+</div>
 
----
+<br>
 
-<h1 align="center">✨ Hi, I'm Shiva Rawat! 👋</h1>
-<h3 align="center">🌟 Full Stack Developer | Software Enthusiast | Creative Thinker</h3>
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&duration=4000&pause=1200&color=00D4FF&center=true&vCenter=true&width=650&lines=Hi+there!+I'm+Shiva+Rawat;Full-Stack+Developer+%26+Problem+Solver;Building+scalable+web+experiences;Crafting+modern+UIs+with+love;Always+exploring+AI+%26+3D;Let's+create+something+awesome!" alt="Typing SVG" />
+</div>
 
----
+<br>
 
-### 🌈 About Me 🌻  
-- 👨‍💻 *BCA Student passionate about solving real-world problems with code.*  
-- 🚀 *Exploring the realms of* **Full-Stack Development, AI, and 3D Web Experiences.**  
-- 🎨 *Lover of stunning UI/UX and anime-inspired designs.*  
-- 💡 Favorite Quote: *"Code is poetry, and I’m the poet of my own world."*  
-
----
-
-### 🛠️ My Tech Toolbox 🔧  
-#### 🌍 Frontend Stack  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,shadcn" alt="Frontend Tech Stack" />
+  <a href="https://linkedin.com/in/shiva-rawat">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:your.email@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://github.com/shivarawat?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos"/>
+  </a>
 </p>
 
-#### ⚙️ Backend & Database  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,django,python" alt="Backend Tech Stack" />
-</p>
-
-#### 🤖 AI & Other Tools  
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,go,linux" alt="AI & Dev Tools" />
-</p>
+<br>
 
 ---
 
-### 🚀 Latest Projects  
-🔹 **[Futuristic 3D AI Portfolio](https://github.com/shivarawat/3d-ai-portfolio)** – *Showcasing AI-driven interactive experiences.*  
-🔹 **[Solo Leveling Workout Tracker](https://github.com/shivarawat/solo-leveling-fitness)** – *A gamified fitness app inspired by anime.*  
+### 🌟 About Me
 
+- 🎓 BCA student passionate about **clean code**, **performance**, and **user experience**
+- 🚀 Full-stack developer specializing in **modern JavaScript**, **TypeScript**, and **scalable architectures**
+- 🌐 Currently diving deep into **AI integration**, **Three.js / WebGL**, and **immersive web experiences**
+- 🎨 Design enthusiast — love pixel-perfect UIs, smooth animations & anime-inspired aesthetics
+- 🛠️ Believer in: *"Great software is equal parts engineering and art."*
 
-🌟 *"Keep coding, keep growing, and make every pixel count!"* 🚀
+<br>
 
-=======
-# React + TypeScript + Vite
+### 🏆 GitHub Profile Trophies
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=shivarawat&theme=radical&no-frame=true&margin-w=15&margin-h=15&row=1&column=7" alt="Trophies" />
+</p>
 
-Currently, two official plugins are available:
+<br>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 🔥 GitHub Stats & Activity
 
-## React Compiler
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=shivarawat&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivarawat&theme=radical&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="Streak" width="48%" />
+</div>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivarawat&layout=compact&theme=radical&hide_border=true&langs_count=8&hide=html,css" alt="Top Languages" width="60%" />
+</div>
 
-## Expanding the ESLint configuration
+<br>
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 🐍 Contribution Snake
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+<p align="center">
+  <img src="https://raw.githubusercontent.com/shivarawat/shivarawat/output/github-snake-dark.svg" alt="snake" />
+  <!-- Light version: https://raw.githubusercontent.com/shivarawat/shivarawat/output/github-snake.svg -->
+</p>
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+<br>
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 🛠️ Tech Stack
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,shadcn,redux,threejs,git,github,vscode&perline=8" alt="Frontend" /><br><br>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,mongodb,mysql,postgres,python,django,fastapi&perline=8" alt="Backend" /><br><br>
+  <img src="https://skillicons.dev/icons?i=docker,aws,gcp,linux,figma,ai,tensorflow,supabase,vercel&perline=8" alt="Tools & Cloud" />
+</div>
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+<br>
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
->>>>>>> d55f137 (add comit)
-=======
->>>>>>> 85e851c (Update project code)
+### 🌟 Featured Projects
+
+| Project | Description | Tech |
+|-------|-------------|------|
+| **Interactive 3D Portfolio** | Immersive personal site with Three.js animations | Next.js • Three.js • Tailwind |
+| **Real-time Full-Stack App** | Chat / dashboard with live updates & auth | Next.js • Tailwind • Supabase • Socket.io |
+| **AI Experiment Playground** | Image generation / text tools with modern UI | React • Python • FastAPI • TensorFlow |
+| **E-Commerce Platform** | Complete store with admin panel & payments | MERN • Tailwind • Stripe |
+
+→ More projects on my [repositories page](https://github.com/shivarawat?tab=repositories)
+
+<br>
+
+### 📬 Let's Connect & Collaborate
+
+<div align="center">
+  <a href="https://twitter.com/yourhandle"><img src="https://skillicons.dev/icons?i=twitter" width="48" alt="Twitter"/></a>
+  <a href="https://linkedin.com/in/shiva-rawat"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn"/></a>
+  <a href="https://instagram.com/yourhandle"><img src="https://skillicons.dev/icons?i=instagram" width="48" alt="Instagram"/></a>
+  <a href="https://discord.gg/yourtag"><img src="https://skillicons.dev/icons?i=discord" width="48" alt="Discord"/></a>
+</div>
+
+<br><br>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&text=Thanks%20for%20stopping%20by!%20✨&fontSize=30&fontColor=fff&animation=twinkling" alt="wave footer" />
+</div>
