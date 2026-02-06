@@ -39,32 +39,12 @@
 ### 🏆 GitHub Profile Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=shivarawat&theme=radical&no-frame=true&margin-w=15&margin-h=15&row=1&column=7" alt="Trophies" />
+  <img src="https://cdn.pixabay.com/animation/2024/12/15/18/37/18-37-11-176__480.png" />
 </p>
 
 <br>
 
 ### 🔥 GitHub Stats & Activity
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shivarawat&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivarawat&theme=radical&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="Streak" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivarawat&layout=compact&theme=radical&hide_border=true&langs_count=8&hide=html,css" alt="Top Languages" width="60%" />
-</div>
-
-<br>
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/shivarawat/shivarawat/output/github-snake-dark.svg" alt="snake" />
-  <!-- Light version: https://raw.githubusercontent.com/shivarawat/shivarawat/output/github-snake.svg -->
-</p>
-
-<br>
 
 ### 🛠️ Tech Stack
 
